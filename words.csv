@@ -1,217 +1,217 @@
 theme,english,standard,dialect,pronunciation,region,audio
-Greetings and everyday phrases,Hello,Բարև,,,,hello.mp3
-Greetings and everyday phrases,Good morning,Բարի լույս,,,,good-morning.mp3
-Greetings and everyday phrases,Good evening,Բարի երեկո,Պարի ուրյուգուն,Pari uryugun,,good-evening.mp3
-Greetings and everyday phrases,Good night,Բարի գիշեր,Պարի քշեր,Pari qsher,,good-night.mp3
-Greetings and everyday phrases,How are you?,Ինչպե՞ս ես,Հու՞նցս,Huncs?,,how-are-you.mp3
-Greetings and everyday phrases,Thank you,Շնորհակալություն,Ապրես,Apres,,thank-you.mp3
-Greetings and everyday phrases,Please / Here you are,Խնդրեմ,,,,please.mp3
-Greetings and everyday phrases,Welcome,Բարի գալուստ,,,,welcome.mp3
-Greetings and everyday phrases,Goodbye,Ցտեսություն,,,,goodbye.mp3
-Greetings and everyday phrases,Yes,Այո,Հա,Ha,,yes.mp3
-Greetings and everyday phrases,No,Ոչ,Չէ,Che,,no.mp3
-Greetings and everyday phrases,Come here,Արի այստեղ,Եկ ստեղ,Ek stex,,come-here.mp3
-Greetings and everyday phrases,What are you doing?,Ի՞նչ ես անում,Հի՞նչս անում,Hinchs anum?,,what-are-you-doing.mp3
-Greetings and everyday phrases,Where are you going?,Ո՞ւր ես գնում,Շտե՞ղս քինամ,Shtexs qinam?,,where-are-you-going.mp3
-Greetings and everyday phrases,I don't know,Չգիտեմ,Գիդումչում,Gidumchum,,i-do-not-know.mp3
-Greetings and everyday phrases,Okay / all right,Լավ,Լ(յ)ավ,L(y)av,,okay.mp3
-Greetings and everyday phrases,Sit down,Նստիր,Նստե,Nste,,sit-down.mp3
-Greetings and everyday phrases,Let's go,Գնացինք,Քեցինք,Qecinq,,let-us-go.mp3
-Family and people,Mother,Մայր,,,,mother.mp3
-Family and people,Father,Հայր,,,,father.mp3
-Family and people,Grandmother,Տատիկ,Բաբո,Babo,,grandmother.mp3
-Family and people,Grandfather,Պապիկ,Դեդո,Dedo,,grandfather.mp3
-Family and people,Brother,Եղբայր,Ախպեր,Axper,,brother.mp3
-Family and people,Sister,Քույր,Քուր,Qur,,sister.mp3
-Family and people,Son,Որդի,,,,son.mp3
-Family and people,Daughter,Դուստր,,,,daughter.mp3
-Family and people,Child,Երեխա,Խոխա,Xoxa,,child.mp3
-Family and people,Boy,Տղա,Տղա,Txa,,boy.mp3
-Family and people,Girl,Աղջիկ,Աղջիկ,Axjik,,girl.mp3
-Family and people,Husband,Ամուսին,Մարդ,Mard,,husband.mp3
-Family and people,Wife,Կին,Կնեգ,Kneg,,wife.mp3
-Family and people,Aunt (mother's sister),Մորաքույր,,,,aunt-sister-of-mother.mp3
-Family and people,Uncle (father's brother),Հորեղբայր,Ամի,Ami,,uncle-brother-of-father.mp3
-Family and people,Bride / daughter-in-law,Հարս,,,,bride.mp3
-Family and people,Groom / son-in-law,Փեսա,,,,groom.mp3
-Family and people,Neighbour,Հարևան,,,,neighbour.mp3
-Family and people,Guest,Հյուր,,,,guest.mp3
-Family and people,Friend,Ընկեր,Հնգեր,Hnger,,friend.mp3
-Home and household,House / home,Տուն,Տոն,Ton,,home.mp3
-Home and household,Door,Դուռ,,,,door.mp3
-Home and household,Window,Պատուհան,,,,window.mp3
-Home and household,Roof,Տանիք,,,,roof.mp3
-Home and household,Yard,Բակ,Հայաթ,Hayat,,yard.mp3
-Home and household,Room,Սենյակ,Սենյակ,,,room.mp3
-Home and household,Bed,Մահճակալ,,,,bed.mp3
-Home and household,Table,Սեղան,Սեղան,Sexan,,table.mp3
-Home and household,Chair,Աթոռ,Աթոռ,Ator,,chair.mp3
-Home and household,Fire,Կրակ,Կրակ,Krak,,fire.mp3
-Home and household,Tonir (clay oven),Թոնիր,,,,tonir-clay-oven.mp3
-Home and household,Water jug,Կուժ,,,,water-jug.mp3
-Home and household,Spoon,Գդալ,Քթոլ,Qtol,,spoon.mp3
-Home and household,Plate,Ափսե,Տալեք,Taleq,,plate.mp3
-Home and household,Cup / glass,Բաժակ,Բաժակ,Bajak,,cup.mp3
-Home and household,Carpet,Գորգ,,,,carpet.mp3
-Home and household,Key,Բանալի,,,,key.mp3
-Home and household,Broom,Ավել,,,,broom.mp3
-Food and cooking,Bread,Հաց,,,,bread.mp3
-Food and cooking,Lavash,Լավաշ,,,,lavash.mp3
-Food and cooking,Water,Ջուր,Ճուր,Chur,,water.mp3
-Food and cooking,Milk,Կաթ,,,,milk.mp3
-Food and cooking,Cheese,Պանիր,Պաներ,Paner,,cheese.mp3
-Food and cooking,Butter,Կարագ,,,,butter.mp3
-Food and cooking,Matsun (yogurt),Մածուն,,,,matsun-yogurt.mp3
-Food and cooking,Meat,Միս,Մես,Mes,,meat.mp3
-Food and cooking,Egg,Ձու,Ծ(յ)ու,Cyu,,egg.mp3
-Food and cooking,Salt,Աղ,Աղ,Ax,,salt.mp3
-Food and cooking,Honey,Մեղր,Մղր,Mxr,,honey.mp3
-Food and cooking,Wine,Գինի,Կինի,Kini,,wine.mp3
-Food and cooking,Mulberry vodka,Թթի օղի,Թթե օղի,Tte oxi,,mulberry-vodka.mp3
-Food and cooking,Greens / herbs,Կանաչի,Կնանչի,Knanchi,,greens-herbs.mp3
-Food and cooking,Zhengyalov hats (herb flatbread),Ժենգյալով հաց,Ժենգյալավ հաց,Jengyalav hac,,zhengyalov-hats.mp3
-Food and cooking,Potato,Կարտոֆիլ,Կառտոշկա,kartoshka,,potato.mp3
-Food and cooking,Apple,Խնձոր,Խնձ(յ)որ,Xncyor,,apple.mp3
-Food and cooking,Pomegranate,Նուռ,Նոռնը,Norny,,pomegranate.mp3
-Food and cooking,Mulberry,Թութ,,,,mulberry.mp3
-Food and cooking,Walnut,Ընկույզ,Տկողեն,Tkoxen,,walnut.mp3
-Food and cooking,To cook,Եփել,,,,to-cook.mp3
-Food and cooking,To eat,Ուտել,Օտել,Otel,,to-eat.mp3
-Food and cooking,To drink,Խմել,Խմել,Xmel,,to-drink.mp3
-Food and cooking,Delicious,Համեղ,Համավ,Hamav,,delicious.mp3
-Food and cooking,Hungry,Սոված,Սոված,Sovac,,hungry.mp3
-"Nature, land and weather",Mountain,Սար / Լեռ,Սար,Sar,,mountain.mp3
-"Nature, land and weather",Forest,Անտառ,Անտառ,Antar,,forest.mp3
-"Nature, land and weather",River,Գետ,Կետ,Ket,,river.mp3
-"Nature, land and weather",Spring (of water),Աղբյուր,,,,spring-of-water.mp3
-"Nature, land and weather",Field,Դաշտ,,,,field.mp3
-"Nature, land and weather",Stone,Քար,Քար,Qar,,stone.mp3
-"Nature, land and weather",Tree,Ծառ,Ծառ,Car,,tree.mp3
-"Nature, land and weather",Flower,Ծաղիկ,Ծաղեկ,Caxek,,flower.mp3
-"Nature, land and weather",Sky,Երկինք,Երկինք,Erkinq,,sky.mp3
-"Nature, land and weather",Sun,Արև,Արև,Arev,,sun.mp3
-"Nature, land and weather",Moon,Լուսին,Լուսին,Lusin,,moon.mp3
-"Nature, land and weather",Rain,Անձրև,Թոռ,Tor,,rain.mp3
-"Nature, land and weather",Snow,Ձյուն,Ծյուն,Cyun,,snow.mp3
-"Nature, land and weather",Wind,Քամի,Քամե,Qame,,wind.mp3
-"Nature, land and weather",Road,Ճանապարհ,,,,road.mp3
-"Nature, land and weather",Village,Գյուղ,,,,village.mp3
-"Nature, land and weather",Gorge / valley,Ձոր,Ծյոր,Cyor,,gorge.mp3
-"Nature, land and weather",Garden / orchard,Այգի,,,,garden.mp3
-Animals and farming,Cow,Կով,,,,cow.mp3
-Animals and farming,Sheep,Ոչխար,,,,sheep.mp3
-Animals and farming,Goat,Այծ,,,,goat.mp3
-Animals and farming,Horse,Ձի,,,,horse.mp3
-Animals and farming,Donkey,Էշ,,,,donkey.mp3
-Animals and farming,Dog,Շուն,,,,dog.mp3
-Animals and farming,Cat,Կատու,,,,cat.mp3
-Animals and farming,Chicken / hen,Հավ,,,,chicken.mp3
-Animals and farming,Rooster,Աքաղաղ,,,,rooster.mp3
-Animals and farming,Ox,Եզ,,,,ox.mp3
-Animals and farming,Bee,Մեղու,Մղրաճանճ,Mxrachanch,,bee.mp3
-Animals and farming,Bird,Թռչուն,,,,bird.mp3
-Animals and farming,Wolf,Գայլ,,,,wolf.mp3
-Animals and farming,Shepherd,Հովիվ,,,,shepherd.mp3
-Animals and farming,To plough,Վարել,,,,to-plough.mp3
-Animals and farming,Harvest,Բերք,,,,harvest.mp3
-Animals and farming,Wheat,Ցորեն,,,,wheat.mp3
-Animals and farming,Grape,Խաղող,,,,grape.mp3
-Body and health,Head,Գլուխ,Կլոխ,Klox,,head.mp3
-Body and health,Eye,Աչք,Աչք,Achq,,eye.mp3
-Body and health,Ear,Ականջ,Անջուկ,Anjuk,,ear.mp3
-Body and health,Nose,Քիթ,Քեթ,Qet,,nose.mp3
-Body and health,Mouth,Բերան,Պերան,Peran,,mouth.mp3
-Body and health,Tooth,Ատամ,Կ(ը)ռեք,Kyreq,,tooth.mp3
-Body and health,Hair,Մազ,Մազ,Maz,,hair.mp3
-Body and health,Face,Երես,Իրես,Ires,,face.mp3
-Body and health,Hand,Ձեռք,Ցերք,Cerq,,hand.mp3
-Body and health,Leg / foot,Ոտք,Վնը,Vny,,leg.mp3
-Body and health,Heart,Սիրտ,Սերտ,Sert,,heart.mp3
-Body and health,Back,Մեջք,,,,back.mp3
-Body and health,Belly,Փոր,,,,belly.mp3
-Body and health,Sick,Հիվանդ,Հիվանդ,Hivand,,sick.mp3
-Body and health,Tired,Հոգնած,Հոգնած,Hognac,,tired.mp3
-Common verbs,To go,Գնալ,Քինալ,Qinal,,to-go.mp3
-Common verbs,To come,Գալ,Կյալ,Kyal,,to-come.mp3
-Common verbs,To see,Տեսնել,Տեսնալ,Tesnal,,to-see.mp3
-Common verbs,To say,Ասել,Ասել,Asel,,to-say.mp3
-Common verbs,To give,Տալ,Տալ,Tal,,to-give.mp3
-Common verbs,To take,Վերցնել,Յոր օնել,Yor onel,,to-take.mp3
-Common verbs,To do / make,Անել,Անել,Anel,,to-do.mp3
-Common verbs,To know,Իմանալ,Գիդալ,Gidal,,to-know.mp3
-Common verbs,To want,Ուզել,Օզել,Ozel,,to-want.mp3
-Common verbs,To sleep,Քնել,Քօն ինել,Qon inel,,to-sleep.mp3
-Common verbs,To work,Աշխատել,Ըշխադել,Yshxadel,,to-work.mp3
-Common verbs,To sit,Նստել,Նստել,Nstel,,to-sit.mp3
-Common verbs,To stand,Կանգնել,Կաղնել,Kaxnel,,to-stand.mp3
-Common verbs,To run,Վազել,Վազել,Vazel,,to-run.mp3
-Common verbs,To speak,Խոսել,Խոսել,Xosel,,to-speak.mp3
-Common verbs,To laugh,Ծիծաղել,Ծիծյաղել,Cicyaxel,,to-laugh.mp3
-Common verbs,To cry,Լացել,Լաց ինել,L(y)ac inel,,to-cry.mp3
-Common verbs,To look,Նայել,Եշել,Eshel,,to-look.mp3
-Common verbs,To call (someone),Կանչել,Կանչել,Kanchel,,to-call-someone.mp3
-"Describing words, time and place",Good,Լավ,Լ(յ)ավ,L(y)av,,good.mp3
-"Describing words, time and place",Bad,Վատ,Փիս,Pis,,bad.mp3
-"Describing words, time and place",Big,Մեծ,Մըծ,M(y)c,,big.mp3
-"Describing words, time and place",Small,Փոքր,Կուճիր,Kuchir,,small.mp3
-"Describing words, time and place",Beautiful,Գեղեցիկ,Ղաշանգ,Xashang,,beautiful.mp3
-"Describing words, time and place",Old (thing),Հին,Քոյնա,Qo(yh)na,,old-thing.mp3
-"Describing words, time and place",Old (person),Ծեր,Պառավ,Parav,,old-person.mp3
-"Describing words, time and place",New,Նոր,Նոր,Nor,,new.mp3
-"Describing words, time and place",Hot / warm,Տաք,Տաք,Taq,,hot.mp3
-"Describing words, time and place",Cold,Սառը,Սառը,Sary,,cold.mp3
-"Describing words, time and place",A lot / many,Շատ,Շատ,Shat,,a-lot.mp3
-"Describing words, time and place",A little / few,Քիչ,Խրեգ,Xreg,,a-little.mp3
-"Describing words, time and place",Quickly,Արագ,Արագ,Arag,,quickly.mp3
-"Describing words, time and place",Slowly,Դանդաղ,Կամա(ն)ց,Kama(n)c,,slowly.mp3
-"Describing words, time and place",Here,Այստեղ,Ստեղ,Stex,,here.mp3
-"Describing words, time and place",There,Այնտեղ,Դեղ,Dex,,there.mp3
-"Describing words, time and place",Now,Հիմա,Մեհենգ,Meheng,,now.mp3
-"Describing words, time and place",Today,Այսօր,Սօր,Sor,,today.mp3
-"Describing words, time and place",Yesterday,Երեկ,Երեգի,Eregi,,yesterday.mp3
-"Describing words, time and place",Tomorrow,Վաղը,Էքուծ,Equc,,tomorrow.mp3
-"Describing words, time and place",Morning,Առավոտ,Առավոտ,Aravot,,morning.mp3
-"Describing words, time and place",Evening,Երեկո,Ուրուգուն,Urugun,,evening.mp3
-"Describing words, time and place",Always,Միշտ,Միշտ,Misht,,always.mp3
-Feelings and character,Love,Սեր,Սեր,Ser,,love.mp3
-Feelings and character,Joy,Ուրախություն,Ուրախություն,Uraxutyun,,joy.mp3
-Feelings and character,Sadness,Տխրություն,Տխրություն,Txrutyun,,sadness.mp3
-Feelings and character,Fear,Վախ,Վախ,Vax,,fear.mp3
-Feelings and character,Happy,Ուրախ,Ուրախ,Urax,,happy.mp3
-Feelings and character,Angry,Բարկացած,,,,angry.mp3
-Feelings and character,Brave,Քաջ,,,,brave.mp3
-Feelings and character,Clever,Խելացի,Խելունք,Xelunq,,clever.mp3
-Feelings and character,Stubborn,Համառ,,,,stubborn.mp3
-Feelings and character,Lazy,Ծույլ,,,,lazy.mp3
-Feelings and character,Kind,Բարի,,,,kind.mp3
-Feelings and character,Shame,Ամոթ,Համոթ,Hamot,,shame.mp3
-Feelings and character,Longing,Կարոտ,Կարոտ,Karot,,longing.mp3
-Feelings and character,I miss you,Կարոտել եմ քեզ,Կարոտալում քեզ,Karotalum qez,,i-miss-you.mp3
-"Traditions, celebrations and crafts",Wedding,Հարսանիք,Հրսանեք,Hrsaneq,,wedding.mp3
-"Traditions, celebrations and crafts",Feast / gathering,Քեֆ,Քեֆ,Qef,,feast.mp3
-"Traditions, celebrations and crafts",Toast (at the table),Կենաց,Կենած,Kenac,,toast.mp3
-"Traditions, celebrations and crafts",Song,Երգ,Երգ,Erg,,song.mp3
-"Traditions, celebrations and crafts",Dance,Պար,Պար,Par,,dance.mp3
-"Traditions, celebrations and crafts",Church,Եկեղեցի,Եկեղեցի,Ekexeci,,church.mp3
-"Traditions, celebrations and crafts",New Year,Նոր տարի,Նոր տարե,Tor tare,,new-year.mp3
-"Traditions, celebrations and crafts",Easter,Զատիկ,Զատիկ,Zatik,,easter.mp3
-"Traditions, celebrations and crafts",Gift,Նվեր,Նվեր,Tver,,gift.mp3
-"Traditions, celebrations and crafts",Carpet weaving,Գորգագործություն,,,,carpet-weaving.mp3
-"Traditions, celebrations and crafts",Silk,Մետաքս,,,,silk.mp3
-"Traditions, celebrations and crafts",Embroidery,Ասեղնագործություն,,,,embroidery.mp3
-"Traditions, celebrations and crafts",Blessing,Օրհնություն,,,,blessing.mp3
-"Expressions, blessings and wishes",Long may you live (warm thanks),Երկար ապրես,Էրգան ապրիս,Ergan apris,,long-may-you-live.mp3
-"Expressions, blessings and wishes",Bless your hands (to a cook or host),Ձեռքերդ դալար,,,,bless-your-hands.mp3
-"Expressions, blessings and wishes",Enjoy your meal / may it be sweet,Անուշ լինի,Անուշ ինի,Anush ini,,enjoy-your-meal.mp3
-"Expressions, blessings and wishes",To your health (toast),Կենացդ,Կենացդ,Kenacd,,to-your-health.mp3
-"Expressions, blessings and wishes",God willing,Աստված տա,Աստուծ տա,Astuc ta,,god-willing.mp3
-"Expressions, blessings and wishes",What a pity,Ափսոս,Ափսոս,Apsos,,what-a-pity.mp3
-"Expressions, blessings and wishes","Come in, please (to guests)",Համեցեք,,,,come-in-please.mp3
-"Expressions, blessings and wishes",My dear (term of endearment),Ջան,Ջան,Jan,,my-dear-jan.mp3
-"Expressions, blessings and wishes",Let me take your pain (affection),Ցավդ տանեմ,Ցավդ տանիմ,Cavd tanim,,let-me-take-your-pain.mp3
-"Expressions, blessings and wishes",Have a safe journey,Բարի ճանապարհ,Պարի ճանապարհ,Pari chanaparh,,have-a-safe-journey.mp3
-"Expressions, blessings and wishes",Good luck,Հաջողություն,,,,good-luck.mp3
-"Expressions, blessings and wishes",Don't worry,Մի՛ անհանգստացիր,,,,do-not-worry.mp3
-"Expressions, blessings and wishes",Let it be,Թող լինի,,,,let-it-be.mp3
-"Expressions, blessings and wishes",May the earth rest lightly on them,Հողը թեթև լինի,,,,may-the-earth-rest-lightly-on-them.mp3
-"Expressions, blessings and wishes",Happy holiday,Շնորհավոր տոն,Շնորհավոր,Shnorhavor,,happy-holiday.mp3
+Greetings and everyday phrases,Hello,Բարև,,,,audio\hello.mp3
+Greetings and everyday phrases,Good morning,Բարի լույս,,,,audio\good-morning.mp3
+Greetings and everyday phrases,Good evening,Բարի երեկո,Պարի ուրյուգուն,Pari uryugun,,audio\good-evening.mp3
+Greetings and everyday phrases,Good night,Բարի գիշեր,Պարի քշեր,Pari qsher,,audio\good-night.mp3
+Greetings and everyday phrases,How are you?,Ինչպե՞ս ես,Հու՞նցս,Huncs?,,audio\how-are-you.mp3
+Greetings and everyday phrases,Thank you,Շնորհակալություն,Ապրես,Apres,,audio\thank-you.mp3
+Greetings and everyday phrases,Please / Here you are,Խնդրեմ,,,,audio\please.mp3
+Greetings and everyday phrases,Welcome,Բարի գալուստ,,,,audio\welcome.mp3
+Greetings and everyday phrases,Goodbye,Ցտեսություն,,,,audio\goodbye.mp3
+Greetings and everyday phrases,Yes,Այո,Հա,Ha,,audio\yes.mp3
+Greetings and everyday phrases,No,Ոչ,Չէ,Che,,audio\no.mp3
+Greetings and everyday phrases,Come here,Արի այստեղ,Եկ ստեղ,Ek stex,,audio\come-here.mp3
+Greetings and everyday phrases,What are you doing?,Ի՞նչ ես անում,Հի՞նչս անում,Hinchs anum?,,audio\what-are-you-doing.mp3
+Greetings and everyday phrases,Where are you going?,Ո՞ւր ես գնում,Շտե՞ղս քինամ,Shtexs qinam?,,audio\where-are-you-going.mp3
+Greetings and everyday phrases,I don't know,Չգիտեմ,Գիդումչում,Gidumchum,,audio\i-do-not-know.mp3
+Greetings and everyday phrases,Okay / all right,Լավ,Լ(յ)ավ,L(y)av,,audio\okay.mp3
+Greetings and everyday phrases,Sit down,Նստիր,Նստե,Nste,,audio\sit-down.mp3
+Greetings and everyday phrases,Let's go,Գնացինք,Քեցինք,Qecinq,,audio\let-us-go.mp3
+Family and people,Mother,Մայր,,,,audio\mother.mp3
+Family and people,Father,Հայր,,,,audio\father.mp3
+Family and people,Grandmother,Տատիկ,Բաբո,Babo,,audio\grandmother.mp3
+Family and people,Grandfather,Պապիկ,Դեդո,Dedo,,audio\grandfather.mp3
+Family and people,Brother,Եղբայր,Ախպեր,Axper,,audio\brother.mp3
+Family and people,Sister,Քույր,Քուր,Qur,,audio\sister.mp3
+Family and people,Son,Որդի,,,,audio\son.mp3
+Family and people,Daughter,Դուստր,,,,audio\daughter.mp3
+Family and people,Child,Երեխա,Խոխա,Xoxa,,audio\child.mp3
+Family and people,Boy,Տղա,Տղա,Txa,,audio\boy.mp3
+Family and people,Girl,Աղջիկ,Աղջիկ,Axjik,,audio\girl.mp3
+Family and people,Husband,Ամուսին,Մարդ,Mard,,audio\husband.mp3
+Family and people,Wife,Կին,Կնեգ,Kneg,,audio\wife.mp3
+Family and people,Aunt (mother's sister),Մորաքույր,,,,audio\aunt-sister-of-mother.mp3
+Family and people,Uncle (father's brother),Հորեղբայր,Ամի,Ami,,audio\uncle-brother-of-father.mp3
+Family and people,Bride / daughter-in-law,Հարս,,,,audio\bride.mp3
+Family and people,Groom / son-in-law,Փեսա,,,,audio\groom.mp3
+Family and people,Neighbour,Հարևան,,,,audio\neighbour.mp3
+Family and people,Guest,Հյուր,,,,audio\guest.mp3
+Family and people,Friend,Ընկեր,Հնգեր,Hnger,,audio\friend.mp3
+Home and household,House / home,Տուն,Տոն,Ton,,audio\home.mp3
+Home and household,Door,Դուռ,,,,audio\door.mp3
+Home and household,Window,Պատուհան,,,,audio\window.mp3
+Home and household,Roof,Տանիք,,,,audio\roof.mp3
+Home and household,Yard,Բակ,Հայաթ,Hayat,,audio\yard.mp3
+Home and household,Room,Սենյակ,Սենյակ,,,audio\room.mp3
+Home and household,Bed,Մահճակալ,,,,audio\bed.mp3
+Home and household,Table,Սեղան,Սեղան,Sexan,,audio\table.mp3
+Home and household,Chair,Աթոռ,Աթոռ,Ator,,audio\chair.mp3
+Home and household,Fire,Կրակ,Կրակ,Krak,,audio\fire.mp3
+Home and household,Tonir (clay oven),Թոնիր,,,,audio\tonir-clay-oven.mp3
+Home and household,Water jug,Կուժ,,,,audio\water-jug.mp3
+Home and household,Spoon,Գդալ,Քթոլ,Qtol,,audio\spoon.mp3
+Home and household,Plate,Ափսե,Տալեք,Taleq,,audio\plate.mp3
+Home and household,Cup / glass,Բաժակ,Բաժակ,Bajak,,audio\cup.mp3
+Home and household,Carpet,Գորգ,,,,audio\carpet.mp3
+Home and household,Key,Բանալի,,,,audio\key.mp3
+Home and household,Broom,Ավել,,,,audio\broom.mp3
+Food and cooking,Bread,Հաց,,,,audio\bread.mp3
+Food and cooking,Lavash,Լավաշ,,,,audio\lavash.mp3
+Food and cooking,Water,Ջուր,Ճուր,Chur,,audio\water.mp3
+Food and cooking,Milk,Կաթ,,,,audio\milk.mp3
+Food and cooking,Cheese,Պանիր,Պաներ,Paner,,audio\cheese.mp3
+Food and cooking,Butter,Կարագ,,,,audio\butter.mp3
+Food and cooking,Matsun (yogurt),Մածուն,,,,audio\matsun-yogurt.mp3
+Food and cooking,Meat,Միս,Մես,Mes,,audio\meat.mp3
+Food and cooking,Egg,Ձու,Ծ(յ)ու,Cyu,,audio\egg.mp3
+Food and cooking,Salt,Աղ,Աղ,Ax,,audio\salt.mp3
+Food and cooking,Honey,Մեղր,Մղր,Mxr,,audio\honey.mp3
+Food and cooking,Wine,Գինի,Կինի,Kini,,audio\wine.mp3
+Food and cooking,Mulberry vodka,Թթի օղի,Թթե օղի,Tte oxi,,audio\mulberry-vodka.mp3
+Food and cooking,Greens / herbs,Կանաչի,Կնանչի,Knanchi,,audio\greens-herbs.mp3
+Food and cooking,Zhengyalov hats (herb flatbread),Ժենգյալով հաց,Ժենգյալավ հաց,Jengyalav hac,,audio\zhengyalov-hats.mp3
+Food and cooking,Potato,Կարտոֆիլ,Կառտոշկա,kartoshka,,audio\potato.mp3
+Food and cooking,Apple,Խնձոր,Խնձ(յ)որ,Xncyor,,audio\apple.mp3
+Food and cooking,Pomegranate,Նուռ,Նոռնը,Norny,,audio\pomegranate.mp3
+Food and cooking,Mulberry,Թութ,,,,audio\mulberry.mp3
+Food and cooking,Walnut,Ընկույզ,Տկողեն,Tkoxen,,audio\walnut.mp3
+Food and cooking,To cook,Եփել,,,,audio\to-cook.mp3
+Food and cooking,To eat,Ուտել,Օտել,Otel,,audio\to-eat.mp3
+Food and cooking,To drink,Խմել,Խմել,Xmel,,audio\to-drink.mp3
+Food and cooking,Delicious,Համեղ,Համավ,Hamav,,audio\delicious.mp3
+Food and cooking,Hungry,Սոված,Սոված,Sovac,,audio\hungry.mp3
+"Nature, land and weather",Mountain,Սար / Լեռ,Սար,Sar,,audio\mountain.mp3
+"Nature, land and weather",Forest,Անտառ,Անտառ,Antar,,audio\forest.mp3
+"Nature, land and weather",River,Գետ,Կետ,Ket,,audio\river.mp3
+"Nature, land and weather",Spring (of water),Աղբյուր,,,,audio\spring-of-water.mp3
+"Nature, land and weather",Field,Դաշտ,,,,audio\field.mp3
+"Nature, land and weather",Stone,Քար,Քար,Qar,,audio\stone.mp3
+"Nature, land and weather",Tree,Ծառ,Ծառ,Car,,audio\tree.mp3
+"Nature, land and weather",Flower,Ծաղիկ,Ծաղեկ,Caxek,,audio\flower.mp3
+"Nature, land and weather",Sky,Երկինք,Երկինք,Erkinq,,audio\sky.mp3
+"Nature, land and weather",Sun,Արև,Արև,Arev,,audio\sun.mp3
+"Nature, land and weather",Moon,Լուսին,Լուսին,Lusin,,audio\moon.mp3
+"Nature, land and weather",Rain,Անձրև,Թոռ,Tor,,audio\rain.mp3
+"Nature, land and weather",Snow,Ձյուն,Ծյուն,Cyun,,audio\snow.mp3
+"Nature, land and weather",Wind,Քամի,Քամե,Qame,,audio\wind.mp3
+"Nature, land and weather",Road,Ճանապարհ,,,,audio\road.mp3
+"Nature, land and weather",Village,Գյուղ,,,,audio\village.mp3
+"Nature, land and weather",Gorge / valley,Ձոր,Ծյոր,Cyor,,audio\gorge.mp3
+"Nature, land and weather",Garden / orchard,Այգի,,,,audio\garden.mp3
+Animals and farming,Cow,Կով,,,,audio\cow.mp3
+Animals and farming,Sheep,Ոչխար,,,,audio\sheep.mp3
+Animals and farming,Goat,Այծ,,,,audio\goat.mp3
+Animals and farming,Horse,Ձի,,,,audio\horse.mp3
+Animals and farming,Donkey,Էշ,,,,audio\donkey.mp3
+Animals and farming,Dog,Շուն,,,,audio\dog.mp3
+Animals and farming,Cat,Կատու,,,,audio\cat.mp3
+Animals and farming,Chicken / hen,Հավ,,,,audio\chicken.mp3
+Animals and farming,Rooster,Աքաղաղ,,,,audio\rooster.mp3
+Animals and farming,Ox,Եզ,,,,audio\ox.mp3
+Animals and farming,Bee,Մեղու,Մղրաճանճ,Mxrachanch,,audio\bee.mp3
+Animals and farming,Bird,Թռչուն,,,,audio\bird.mp3
+Animals and farming,Wolf,Գայլ,,,,audio\wolf.mp3
+Animals and farming,Shepherd,Հովիվ,,,,audio\shepherd.mp3
+Animals and farming,To plough,Վարել,,,,audio\to-plough.mp3
+Animals and farming,Harvest,Բերք,,,,audio\harvest.mp3
+Animals and farming,Wheat,Ցորեն,,,,audio\wheat.mp3
+Animals and farming,Grape,Խաղող,,,,audio\grape.mp3
+Body and health,Head,Գլուխ,Կլոխ,Klox,,audio\head.mp3
+Body and health,Eye,Աչք,Աչք,Achq,,audio\eye.mp3
+Body and health,Ear,Ականջ,Անջուկ,Anjuk,,audio\ear.mp3
+Body and health,Nose,Քիթ,Քեթ,Qet,,audio\nose.mp3
+Body and health,Mouth,Բերան,Պերան,Peran,,audio\mouth.mp3
+Body and health,Tooth,Ատամ,Կ(ը)ռեք,Kyreq,,audio\tooth.mp3
+Body and health,Hair,Մազ,Մազ,Maz,,audio\hair.mp3
+Body and health,Face,Երես,Իրես,Ires,,audio\face.mp3
+Body and health,Hand,Ձեռք,Ցերք,Cerq,,audio\hand.mp3
+Body and health,Leg / foot,Ոտք,Վնը,Vny,,audio\leg.mp3
+Body and health,Heart,Սիրտ,Սերտ,Sert,,audio\heart.mp3
+Body and health,Back,Մեջք,,,,audio\back.mp3
+Body and health,Belly,Փոր,,,,audio\belly.mp3
+Body and health,Sick,Հիվանդ,Հիվանդ,Hivand,,audio\sick.mp3
+Body and health,Tired,Հոգնած,Հոգնած,Hognac,,audio\tired.mp3
+Common verbs,To go,Գնալ,Քինալ,Qinal,,audio\to-go.mp3
+Common verbs,To come,Գալ,Կյալ,Kyal,,audio\to-come.mp3
+Common verbs,To see,Տեսնել,Տեսնալ,Tesnal,,audio\to-see.mp3
+Common verbs,To say,Ասել,Ասել,Asel,,audio\to-say.mp3
+Common verbs,To give,Տալ,Տալ,Tal,,audio\to-give.mp3
+Common verbs,To take,Վերցնել,Յոր օնել,Yor onel,,audio\to-take.mp3
+Common verbs,To do / make,Անել,Անել,Anel,,audio\to-do.mp3
+Common verbs,To know,Իմանալ,Գիդալ,Gidal,,audio\to-know.mp3
+Common verbs,To want,Ուզել,Օզել,Ozel,,audio\to-want.mp3
+Common verbs,To sleep,Քնել,Քօն ինել,Qon inel,,audio\to-sleep.mp3
+Common verbs,To work,Աշխատել,Ըշխադել,Yshxadel,,audio\to-work.mp3
+Common verbs,To sit,Նստել,Նստել,Nstel,,audio\to-sit.mp3
+Common verbs,To stand,Կանգնել,Կաղնել,Kaxnel,,audio\to-stand.mp3
+Common verbs,To run,Վազել,Վազել,Vazel,,audio\to-run.mp3
+Common verbs,To speak,Խոսել,Խոսել,Xosel,,audio\to-speak.mp3
+Common verbs,To laugh,Ծիծաղել,Ծիծյաղել,Cicyaxel,,audio\to-laugh.mp3
+Common verbs,To cry,Լացել,Լաց ինել,L(y)ac inel,,audio\to-cry.mp3
+Common verbs,To look,Նայել,Եշել,Eshel,,audio\to-look.mp3
+Common verbs,To call (someone),Կանչել,Կանչել,Kanchel,,audio\to-call-someone.mp3
+"Describing words, time and place",Good,Լավ,Լ(յ)ավ,L(y)av,,audio\good.mp3
+"Describing words, time and place",Bad,Վատ,Փիս,Pis,,audio\bad.mp3
+"Describing words, time and place",Big,Մեծ,Մըծ,M(y)c,,audio\big.mp3
+"Describing words, time and place",Small,Փոքր,Կուճիր,Kuchir,,audio\small.mp3
+"Describing words, time and place",Beautiful,Գեղեցիկ,Ղաշանգ,Xashang,,audio\beautiful.mp3
+"Describing words, time and place",Old (thing),Հին,Քոյնա,Qo(yh)na,,audio\old-thing.mp3
+"Describing words, time and place",Old (person),Ծեր,Պառավ,Parav,,audio\old-person.mp3
+"Describing words, time and place",New,Նոր,Նոր,Nor,,audio\new.mp3
+"Describing words, time and place",Hot / warm,Տաք,Տաք,Taq,,audio\hot.mp3
+"Describing words, time and place",Cold,Սառը,Սառը,Sary,,audio\cold.mp3
+"Describing words, time and place",A lot / many,Շատ,Շատ,Shat,,audio\a-lot.mp3
+"Describing words, time and place",A little / few,Քիչ,Խրեգ,Xreg,,audio\a-little.mp3
+"Describing words, time and place",Quickly,Արագ,Արագ,Arag,,audio\quickly.mp3
+"Describing words, time and place",Slowly,Դանդաղ,Կամա(ն)ց,Kama(n)c,,audio\slowly.mp3
+"Describing words, time and place",Here,Այստեղ,Ստեղ,Stex,,audio\here.mp3
+"Describing words, time and place",There,Այնտեղ,Դեղ,Dex,,audio\there.mp3
+"Describing words, time and place",Now,Հիմա,Մեհենգ,Meheng,,audio\now.mp3
+"Describing words, time and place",Today,Այսօր,Սօր,Sor,,audio\today.mp3
+"Describing words, time and place",Yesterday,Երեկ,Երեգի,Eregi,,audio\yesterday.mp3
+"Describing words, time and place",Tomorrow,Վաղը,Էքուծ,Equc,,audio\tomorrow.mp3
+"Describing words, time and place",Morning,Առավոտ,Առավոտ,Aravot,,audio\morning.mp3
+"Describing words, time and place",Evening,Երեկո,Ուրուգուն,Urugun,,audio\evening.mp3
+"Describing words, time and place",Always,Միշտ,Միշտ,Misht,,audio\always.mp3
+Feelings and character,Love,Սեր,Սեր,Ser,,audio\love.mp3
+Feelings and character,Joy,Ուրախություն,Ուրախություն,Uraxutyun,,audio\joy.mp3
+Feelings and character,Sadness,Տխրություն,Տխրություն,Txrutyun,,audio\sadness.mp3
+Feelings and character,Fear,Վախ,Վախ,Vax,,audio\fear.mp3
+Feelings and character,Happy,Ուրախ,Ուրախ,Urax,,audio\happy.mp3
+Feelings and character,Angry,Բարկացած,,,,audio\angry.mp3
+Feelings and character,Brave,Քաջ,,,,audio\brave.mp3
+Feelings and character,Clever,Խելացի,Խելունք,Xelunq,,audio\clever.mp3
+Feelings and character,Stubborn,Համառ,,,,audio\stubborn.mp3
+Feelings and character,Lazy,Ծույլ,,,,audio\lazy.mp3
+Feelings and character,Kind,Բարի,,,,audio\kind.mp3
+Feelings and character,Shame,Ամոթ,Համոթ,Hamot,,audio\shame.mp3
+Feelings and character,Longing,Կարոտ,Կարոտ,Karot,,audio\longing.mp3
+Feelings and character,I miss you,Կարոտել եմ քեզ,Կարոտալում քեզ,Karotalum qez,,audio\i-miss-you.mp3
+"Traditions, celebrations and crafts",Wedding,Հարսանիք,Հրսանեք,Hrsaneq,,audio\wedding.mp3
+"Traditions, celebrations and crafts",Feast / gathering,Քեֆ,Քեֆ,Qef,,audio\feast.mp3
+"Traditions, celebrations and crafts",Toast (at the table),Կենաց,Կենած,Kenac,,audio\toast.mp3
+"Traditions, celebrations and crafts",Song,Երգ,Երգ,Erg,,audio\song.mp3
+"Traditions, celebrations and crafts",Dance,Պար,Պար,Par,,audio\dance.mp3
+"Traditions, celebrations and crafts",Church,Եկեղեցի,Եկեղեցի,Ekexeci,,audio\church.mp3
+"Traditions, celebrations and crafts",New Year,Նոր տարի,Նոր տարե,Tor tare,,audio\new-year.mp3
+"Traditions, celebrations and crafts",Easter,Զատիկ,Զատիկ,Zatik,,audio\easter.mp3
+"Traditions, celebrations and crafts",Gift,Նվեր,Նվեր,Tver,,audio\gift.mp3
+"Traditions, celebrations and crafts",Carpet weaving,Գորգագործություն,,,,audio\carpet-weaving.mp3
+"Traditions, celebrations and crafts",Silk,Մետաքս,,,,audio\silk.mp3
+"Traditions, celebrations and crafts",Embroidery,Ասեղնագործություն,,,,audio\embroidery.mp3
+"Traditions, celebrations and crafts",Blessing,Օրհնություն,,,,audio\blessing.mp3
+"Expressions, blessings and wishes",Long may you live (warm thanks),Երկար ապրես,Էրգան ապրիս,Ergan apris,,audio\long-may-you-live.mp3
+"Expressions, blessings and wishes",Bless your hands (to a cook or host),Ձեռքերդ դալար,,,,audio\bless-your-hands.mp3
+"Expressions, blessings and wishes",Enjoy your meal / may it be sweet,Անուշ լինի,Անուշ ինի,Anush ini,,audio\enjoy-your-meal.mp3
+"Expressions, blessings and wishes",To your health (toast),Կենացդ,Կենացդ,Kenacd,,audio\to-your-health.mp3
+"Expressions, blessings and wishes",God willing,Աստված տա,Աստուծ տա,Astuc ta,,audio\god-willing.mp3
+"Expressions, blessings and wishes",What a pity,Ափսոս,Ափսոս,Apsos,,audio\what-a-pity.mp3
+"Expressions, blessings and wishes","Come in, please (to guests)",Համեցեք,,,,audio\come-in-please.mp3
+"Expressions, blessings and wishes",My dear (term of endearment),Ջան,Ջան,Jan,,audio\my-dear-jan.mp3
+"Expressions, blessings and wishes",Let me take your pain (affection),Ցավդ տանեմ,Ցավդ տանիմ,Cavd tanim,,audio\let-me-take-your-pain.mp3
+"Expressions, blessings and wishes",Have a safe journey,Բարի ճանապարհ,Պարի ճանապարհ,Pari chanaparh,,audio\have-a-safe-journey.mp3
+"Expressions, blessings and wishes",Good luck,Հաջողություն,,,,audio\good-luck.mp3
+"Expressions, blessings and wishes",Don't worry,Մի՛ անհանգստացիր,,,,audio\do-not-worry.mp3
+"Expressions, blessings and wishes",Let it be,Թող լինի,,,,audio\let-it-be.mp3
+"Expressions, blessings and wishes",May the earth rest lightly on them,Հողը թեթև լինի,,,,audio\may-the-earth-rest-lightly-on-them.mp3
+"Expressions, blessings and wishes",Happy holiday,Շնորհավոր տոն,Շնորհավոր,Shnorhavor,,audio\happy-holiday.mp3
