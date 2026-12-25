@@ -28,7 +28,7 @@ function render() {
       <div class="dialect">${w.dialect}</div>
       <div class="pron">${w.pronunciation || ""}</div>
       <div><strong>EN:</strong> ${w.english || ""}</div>
-      <div><strong>Standard:</strong> ${w.standard || ""}</div>
+      <div><strong>ARM:</strong> ${w.standard || ""}</div>
       ${w.audio ? `<button onclick="playClip('${w.audio.trim()}')">▶ Listen</button>` : ""}
     </div>
   `).join("");
